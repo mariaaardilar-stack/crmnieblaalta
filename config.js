@@ -13,6 +13,6 @@
  * el control total de su base de datos.
  */
 window.NIEBLA_CONFIG = {
-  SUPABASE_URL: 'https://ssjirpogrwtdvzeyjyxp.supabase.co/rest/v1/',
+  SUPABASE_URL: 'https://ssjirpogrwtdvzeyjyxp.supabase.co',
   SUPABASE_ANON_KEY: 'sb_publishable_7-1d63gEiDdtAc7GeLDfUA_uWuOn_82',
 };
